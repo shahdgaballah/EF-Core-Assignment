@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\gdg-backend\\EFCore.Assignement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|e:\\gdg-backend\\efcore.assignement\\efcore.assignement\\migrations\\examinationsystemdb\\20250811131800_createstudentstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|solutionrelative:efcore.assignement\\migrations\\examinationsystemdb\\20250811131800_createstudentstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|e:\\gdg-backend\\efcore.assignement\\efcore.assignement\\contexts\\examinationsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|solutionrelative:efcore.assignement\\contexts\\examinationsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|e:\\gdg-backend\\efcore.assignement\\efcore.assignement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|solutionrelative:efcore.assignement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|e:\\gdg-backend\\efcore.assignement\\efcore.assignement\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|solutionrelative:efcore.assignement\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|e:\\gdg-backend\\efcore.assignement\\efcore.assignement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|solutionrelative:efcore.assignement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|e:\\gdg-backend\\efcore.assignement\\efcore.assignement\\contexts\\shoppingsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF17C49F-8228-435A-B939-2C02248D2332}|EFCore.Assignement\\EFCore.Session01.csproj|solutionrelative:efcore.assignement\\contexts\\shoppingsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250811131800_CreateStudentsTable.cs",
+              "DocumentMoniker": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Migrations\\ExaminationSystemDb\\20250811131800_CreateStudentsTable.cs",
+              "RelativeDocumentMoniker": "EFCore.Assignement\\Migrations\\ExaminationSystemDb\\20250811131800_CreateStudentsTable.cs",
+              "ToolTip": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Migrations\\ExaminationSystemDb\\20250811131800_CreateStudentsTable.cs",
+              "RelativeToolTip": "EFCore.Assignement\\Migrations\\ExaminationSystemDb\\20250811131800_CreateStudentsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:18:01.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "EFCore.Assignement\\Models\\Product.cs",
+              "ToolTip": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Models\\Product.cs",
+              "RelativeToolTip": "EFCore.Assignement\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T12:52:45.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShoppingSystemDbContext.cs",
+              "DocumentMoniker": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Contexts\\ShoppingSystemDbContext.cs",
+              "RelativeDocumentMoniker": "EFCore.Assignement\\Contexts\\ShoppingSystemDbContext.cs",
+              "ToolTip": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Contexts\\ShoppingSystemDbContext.cs",
+              "RelativeToolTip": "EFCore.Assignement\\Contexts\\ShoppingSystemDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:22:05.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "EFCore.Assignement\\Models\\Student.cs",
+              "ToolTip": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Models\\Student.cs",
+              "RelativeToolTip": "EFCore.Assignement\\Models\\Student.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:18:37.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Program.cs",
+              "RelativeDocumentMoniker": "EFCore.Assignement\\Program.cs",
+              "ToolTip": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Program.cs",
+              "RelativeToolTip": "EFCore.Assignement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:14:33.728Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExaminationSystemDbContext.cs",
+              "DocumentMoniker": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Contexts\\ExaminationSystemDbContext.cs",
+              "RelativeDocumentMoniker": "EFCore.Assignement\\Contexts\\ExaminationSystemDbContext.cs",
+              "ToolTip": "E:\\gdg-backend\\EFCore.Assignement\\EFCore.Assignement\\Contexts\\ExaminationSystemDbContext.cs",
+              "RelativeToolTip": "EFCore.Assignement\\Contexts\\ExaminationSystemDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:12:31.14Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
